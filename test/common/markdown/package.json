@@ -8,7 +8,7 @@
         "gulp": "^4.0.2",
         "markdownlint": "^0.21.0",
         "through2": "^4.0.2",
-        "yargs-parser": "13.1.2"
+        "yargs-parser": "15.0.1"
     },
     "devDependencies": {
         "gulp-concat": "^2.6.1",
